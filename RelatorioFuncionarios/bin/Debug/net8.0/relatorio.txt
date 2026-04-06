@@ -1,0 +1,7 @@
+Total de funcionários: 20
+Salário médio: 2500
+
+Funcionários por departamento:
+RH: 10 funcionarios
+TI: 5 funcionarios
+Financeiro: 5 funcionarios
